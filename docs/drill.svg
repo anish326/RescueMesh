@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550" font-family="Arial, sans-serif"><rect width="1080" height="550" rx="24" fill="#0b2432"/>
+<g transform="translate(40 0)">
+<text x="2" y="47" font-size="21" fill="#89ffda" font-weight="700">01</text>
+<text x="44" y="47" font-size="23" fill="white" font-weight="700">Start the drill</text>
+<rect x="0" y="76" width="300" height="446" rx="29" fill="#47717a"/>
+<rect x="3" y="79" width="294" height="440" rx="27" fill="#06151f"/>
+<rect x="10" y="86" width="280" height="426" rx="23" fill="#f1f6f5"/>
+<rect x="119" y="95" width="62" height="6" rx="3" fill="#092633"/>
+<text x="25" y="140" font-size="25" fill="#10323b" font-weight="700">RescueMesh</text>
+<text x="25" y="164" font-size="13" fill="#993a22" font-weight="700">TEST MODE  /  Cannot contact help</text>
+<rect x="23" y="187" width="254" height="260" rx="18" fill="#10323b"/>
+<text x="40" y="218" font-size="13" fill="#94f1d3" font-weight="700">LOCAL ONLY</text>
+<text x="40" y="256" font-size="22" fill="white" font-weight="700">Test an offline alert</text>
+<text x="40" y="285" font-size="16" fill="white" font-weight="400">Start a 15-second drill or</text>
+<text x="40" y="307" font-size="16" fill="white" font-weight="400">save a manual test alert.</text>
+<rect x="37" y="325" width="226" height="45" rx="12" fill="#94f1d3"/>
+<text x="55" y="353" font-size="16" fill="#10323b" font-weight="700">Simulate a crash</text>
+<rect x="37" y="380" width="226" height="45" rx="12" fill="white"/>
+<text x="55" y="408" font-size="16" fill="#10323b" font-weight="700">Save manual test alert</text>
+<rect x="105" y="495" width="90" height="4" rx="2" fill="#10323b"/>
+</g>
+<g transform="translate(390 0)">
+<text x="2" y="47" font-size="21" fill="#89ffda" font-weight="700">02</text>
+<text x="44" y="47" font-size="23" fill="white" font-weight="700">Make a choice</text>
+<rect x="0" y="76" width="300" height="446" rx="29" fill="#47717a"/>
+<rect x="3" y="79" width="294" height="440" rx="27" fill="#06151f"/>
+<rect x="10" y="86" width="280" height="426" rx="23" fill="#f1f6f5"/>
+<rect x="119" y="95" width="62" height="6" rx="3" fill="#092633"/>
+<text x="25" y="140" font-size="25" fill="#10323b" font-weight="700">RescueMesh</text>
+<text x="25" y="164" font-size="13" fill="#993a22" font-weight="700">TEST MODE  /  Cannot contact help</text>
+<rect x="23" y="187" width="254" height="260" rx="18" fill="#10323b"/>
+<text x="40" y="218" font-size="13" fill="#94f1d3" font-weight="700">SIMULATED CRASH</text>
+<text x="40" y="256" font-size="22" fill="white" font-weight="700">Saving in 12 s</text>
+<text x="40" y="285" font-size="16" fill="white" font-weight="400">A test alert will be saved</text>
+<text x="40" y="307" font-size="16" fill="white" font-weight="400">when the timer ends.</text>
+<rect x="37" y="325" width="226" height="45" rx="12" fill="#94f1d3"/>
+<text x="55" y="353" font-size="16" fill="#10323b" font-weight="700">I’m OK · Cancel test</text>
+<rect x="37" y="380" width="226" height="45" rx="12" fill="white"/>
+<text x="55" y="408" font-size="16" fill="#10323b" font-weight="700">Save test now</text>
+<rect x="105" y="495" width="90" height="4" rx="2" fill="#10323b"/>
+</g>
+<g transform="translate(740 0)">
+<text x="2" y="47" font-size="21" fill="#89ffda" font-weight="700">03</text>
+<text x="44" y="47" font-size="23" fill="white" font-weight="700">Find the record</text>
+<rect x="0" y="76" width="300" height="446" rx="29" fill="#47717a"/>
+<rect x="3" y="79" width="294" height="440" rx="27" fill="#06151f"/>
+<rect x="10" y="86" width="280" height="426" rx="23" fill="#f1f6f5"/>
+<rect x="119" y="95" width="62" height="6" rx="3" fill="#092633"/>
+<text x="25" y="140" font-size="25" fill="#10323b" font-weight="700">RescueMesh</text>
+<text x="25" y="164" font-size="13" fill="#993a22" font-weight="700">TEST MODE  /  Cannot contact help</text>
+<text x="25" y="219" font-size="23" fill="#10323b" font-weight="700">Offline queue  ·  1</text>
+<text x="25" y="249" font-size="16" fill="#10323b" font-weight="400">No alerts have been sent.</text>
+<rect x="22" y="273" width="256" height="153" rx="18" fill="white"/>
+<text x="36" y="308" font-size="19" fill="#10323b" font-weight="700">Crash simulation</text>
+<text x="36" y="337" font-size="16" fill="#49646a" font-weight="400">a82f91bc  ·  10:42 AM</text>
+<rect x="34" y="357" width="232" height="49" rx="12" fill="#e1f6ef"/>
+<text x="43" y="387" font-size="15" fill="#006958" font-weight="700">Queued locally · View details</text>
+<rect x="105" y="495" width="90" height="4" rx="2" fill="#10323b"/>
+</g>
+</svg>

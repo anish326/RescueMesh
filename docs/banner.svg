@@ -1,21 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1080" height="375" viewBox="0 0 1080 375">
 <defs>
-<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#09212c"/><stop offset="1" stop-color="#104748"/></linearGradient>
-<pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.2" fill="#9ce8d5" opacity=".17"/></pattern>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#081931"/><stop offset="1" stop-color="#216c79"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe6ae"/><stop offset="1" stop-color="#ff8865"/></linearGradient>
+<clipPath id="frame"><rect width="1080" height="375" rx="24"/></clipPath>
+<g id="tree"><path fill="#092633" d="M0 0l-12 24h5l-11 19h14v14h8V43h14L7 24h5Z"/></g>
+<g id="node"><circle r="21" fill="#74ffdc" opacity=".14"/><circle r="13" fill="#74ffdc" opacity=".3"/><circle r="6" fill="#a6ffdf" stroke="white" stroke-width="2"/></g>
 </defs>
-<rect width="1000" height="290" rx="24" fill="url(#bg)"/>
-<rect x="535" width="465" height="290" rx="24" fill="url(#dots)"/>
+<g clip-path="url(#frame)">
+<rect width="1080" height="375" fill="url(#sky)"/>
+<path stroke="#baf4ee" stroke-width="3" stroke-linecap="round" d="M531 40h.2M685 86h.2M609 122h.2M1002 54h.2M935 105h.2M743 39h.2M1045 138h.2M475 81h.2M641 23h.2"/>
+<circle cx="843" cy="151" r="103" fill="#ffbe85" opacity=".08"/><circle cx="843" cy="151" r="83" fill="url(#sun)"/>
+<path fill="#38617a" d="M380 306L661 135 750 190 815 148 891 196 1014 99 1080 142V375H380Z"/>
+<path fill="#9bc6c9" d="M607 168l54-33 56 35-54-13-15 9-5-9Zm350-24 57-45 48 31-43-13-12 11-8-5Z"/>
+<path fill="#134656" d="M0 260L199 241 396 287 590 206 694 247 771 203 885 251 1012 171 1080 209V375H0Z"/>
+<path fill="#0d3542" d="M0 266Q281 217 498 292T889 278L1080 221V375H0Z"/>
+<path fill="#071e2b" d="M0 290Q165 266 351 316T718 322L1080 263V375H0Z"/>
+<path d="M428 395Q479 326 729 319T777 279T870 237" stroke="#467281" stroke-width="27" fill="none"/>
+<path d="M428 395Q479 326 729 319T777 279T870 237" stroke="#ffe7a4" stroke-width="3" stroke-dasharray="13 12" fill="none"/>
+<use xlink:href="#tree" x="47" y="253"/><use xlink:href="#tree" x="81" y="235"/><use xlink:href="#tree" x="114" y="262"/><use xlink:href="#tree" x="390" y="275"/><use xlink:href="#tree" x="420" y="265"/><use xlink:href="#tree" x="1020" y="220"/><use xlink:href="#tree" x="1050" y="200"/>
+<path d="M538 346Q610 190 735 273Q793 169 898 236" fill="none" stroke="#89ffda" stroke-width="3" stroke-dasharray="6 8"/>
+<use xlink:href="#node" x="538" y="346"/><use xlink:href="#node" x="735" y="273"/><use xlink:href="#node" x="898" y="236"/>
 <g font-family="Arial, sans-serif">
-<text x="49" y="59" fill="#91f4d8" font-size="16" letter-spacing="4" font-weight="bold">CODE ALCHEMISTS   /   0.1</text>
-<text x="45" y="144" font-size="72" font-weight="bold" fill="white" letter-spacing="-3">RescueMesh<tspan fill="#86f5d2"> AI</tspan></text>
-<text x="49" y="197" font-size="25" fill="#e0f3f3">When the signal drops,</text>
-<text x="49" y="231" font-size="25" fill="#e0f3f3">can the alert survive?</text>
-</g>
-<g fill="none" stroke="#83f7d4">
-<g opacity=".24"><circle cx="780" cy="145" r="80"/><circle cx="780" cy="145" r="112"/><circle cx="780" cy="145" r="142"/></g>
-<path d="M600 195L669 70 780 145 890 52 951 178 864 234 780 145 600 195 690 248 780 145 951 178" stroke-width="2" stroke-dasharray="5 6" opacity=".7"/>
-<g fill="#103941" stroke-width="4"><circle cx="600" cy="195" r="9"/><circle cx="669" cy="70" r="9"/><circle cx="890" cy="52" r="9"/><circle cx="951" cy="178" r="9"/><circle cx="864" cy="234" r="9"/><circle cx="690" cy="248" r="9"/></g>
-<rect x="742" y="82" width="76" height="126" rx="15" fill="#09212c" stroke-width="4"/>
-<path d="M769 95h22M772 195h16" stroke-width="4" stroke-linecap="round"/>
-<path d="M754 146h13l8-18 11 34 7-16h13" stroke="#ffab7d" stroke-linejoin="round" stroke-width="5"/>
-</g></svg>
+<text x="52" y="65" fill="#89ffda" font-size="17" font-weight="bold" letter-spacing="4">CODE ALCHEMISTS  /  ANDROID</text>
+<text x="46" y="152" fill="white" font-size="77" font-weight="bold" letter-spacing="-3">RescueMesh<tspan fill="#89ffda"> AI</tspan></text>
+<text x="52" y="205" fill="#fff2d7" font-size="28">Zero bars. One alert.</text>
+<text x="52" y="240" fill="#fff2d7" font-size="28">How far could it travel?</text>
+</g></g></svg>
