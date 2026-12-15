@@ -1,3 +1,4 @@
 /build/
 *.jks
 *.apk
+!/downloads/RescueMesh-v0.1.apk

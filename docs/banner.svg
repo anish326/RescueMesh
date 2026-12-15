@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290">
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#09212c"/><stop offset="1" stop-color="#104748"/></linearGradient>
+<pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.2" fill="#9ce8d5" opacity=".17"/></pattern>
+</defs>
+<rect width="1000" height="290" rx="24" fill="url(#bg)"/>
+<rect x="535" width="465" height="290" rx="24" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif">
+<text x="49" y="59" fill="#91f4d8" font-size="16" letter-spacing="4" font-weight="bold">CODE ALCHEMISTS   /   0.1</text>
+<text x="45" y="144" font-size="72" font-weight="bold" fill="white" letter-spacing="-3">RescueMesh<tspan fill="#86f5d2"> AI</tspan></text>
+<text x="49" y="197" font-size="25" fill="#e0f3f3">When the signal drops,</text>
+<text x="49" y="231" font-size="25" fill="#e0f3f3">can the alert survive?</text>
+</g>
+<g fill="none" stroke="#83f7d4">
+<g opacity=".24"><circle cx="780" cy="145" r="80"/><circle cx="780" cy="145" r="112"/><circle cx="780" cy="145" r="142"/></g>
+<path d="M600 195L669 70 780 145 890 52 951 178 864 234 780 145 600 195 690 248 780 145 951 178" stroke-width="2" stroke-dasharray="5 6" opacity=".7"/>
+<g fill="#103941" stroke-width="4"><circle cx="600" cy="195" r="9"/><circle cx="669" cy="70" r="9"/><circle cx="890" cy="52" r="9"/><circle cx="951" cy="178" r="9"/><circle cx="864" cy="234" r="9"/><circle cx="690" cy="248" r="9"/></g>
+<rect x="742" y="82" width="76" height="126" rx="15" fill="#09212c" stroke-width="4"/>
+<path d="M769 95h22M772 195h16" stroke-width="4" stroke-linecap="round"/>
+<path d="M754 146h13l8-18 11 34 7-16h13" stroke="#ffab7d" stroke-linejoin="round" stroke-width="5"/>
+</g></svg>
